@@ -17,6 +17,10 @@ All commands below run inside the Ubuntu Server Bash shell (`snortassignment@ubu
 | VirtualBox Snapshots | `Pre-Snort-Build` (14/12/2026 11:22 PM), `Snort3-Ready` (15/12/2026 12:27 AM) |
 
 ## Operating the Sensor
+
+<img width="831" height="640" alt="image" src="https://github.com/user-attachments/assets/14a59e46-84dc-4745-b6f6-311bfe2ef902" />
+
+
 1. Re-enable promiscuous mode on `enp0s8` after any VM reboot so the interface captures all traffic on the isolated subnet:
 
        sudo ip link set enp0s8 promisc on
@@ -37,7 +41,11 @@ All commands below run inside the Ubuntu Server Bash shell (`snortassignment@ubu
 
 4. Roll back via VirtualBox Snapshots if needed: restore `Snort3-Ready` to return to the clean post-install state, or `Pre-Snort-Build` to restart from before compilation.
 
-## Installation Reference (From Source)
+## Installation Reference (From Source) 
+
+<img width="874" height="413" alt="image" src="https://github.com/user-attachments/assets/0c7485fb-2848-4d9c-b30f-f13d09815574" />
+
+
 1. Install build dependencies and create the source directory:
 
        sudo apt update && sudo apt install -y build-essential git autoconf automake libtool pkg-config cmake make g++ flex libfl-dev bison libpcap-dev libpcre2-dev libluajit-5.1-dev libssl-dev zlib1g-dev libhwloc-dev liblzma-dev libunwind-dev libdumbnet-dev uuid-dev ca-certificates && mkdir -p ~/snort_src
