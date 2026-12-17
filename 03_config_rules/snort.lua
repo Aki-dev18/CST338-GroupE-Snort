@@ -25,7 +25,7 @@ HOME_NET = '192.168.56.0/24'
 
 -- set up the external network addresses.
 -- (leave as "any" in most situations)
-EXTERNAL_NET = '!$HOME_NET'
+EXTERNAL_NET = 'any'
 
 include 'snort_defaults.lua'
 
